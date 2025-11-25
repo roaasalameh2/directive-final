@@ -1,10 +1,10 @@
 import { Directive } from '@angular/core';
 
 @Directive({
-  selector: '[appBetterHighlite]',
+  selector: '[appUnless]',
   standalone: true
 })
-export class BetterHighliteDirective {
+export class UnlessDirective {
 
   constructor() { }
 
